@@ -1,0 +1,56 @@
+/* ======= GLOBAL STYLES ======= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ======= CARD STYLES ======= */
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+/* ======= BUTTON STYLES ======= */
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* ======= FORM STYLES ======= */
+.input-group-text {
+    border-radius: 10px 0 0 10px;
+}
+
+.form-control {
+    border-radius: 0 10px 10px 0;
+}
+
+.form-control:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 0 0.2rem rgba(79, 172, 254, 0.25);
+}
+
+/* ======= TYPOGRAPHY ======= */
+h1 {
+    font-weight: 700;
+}
+
+/* ======= CATEGORY CARD GRADIENTS ======= */
+.bg-danger { background: linear-gradient(135deg, #dc3545, #c82333) !important; }
+.bg-warning { background: linear-gradient(135deg, #ffc107, #e0a800) !important; }
+.bg-success { background: linear-gradient(135deg, #198754, #146c43) !important; }
+.bg-info { background: linear-gradient(135deg, #0dcaf0, #0aa2c0) !important; }
+
+/* ======= HOVER EFFECTS ======= */
+.card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+
